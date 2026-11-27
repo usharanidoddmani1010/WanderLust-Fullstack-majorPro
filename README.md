@@ -11,13 +11,14 @@ The project demonstrates end-to-end full-stack development, including RESTful ro
 
 ---
 
+
 ## 📸 Application Screenshots
 
 ### 1. Explore All Listings
 
 Browse available properties through a responsive listing gallery featuring property images, descriptions, locations, and pricing.
 
-![All Listings](./screenshots/all-listings.png)
+![All Listings](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/home.png)
 
 ---
 
@@ -25,7 +26,7 @@ Browse available properties through a responsive listing gallery featuring prope
 
 View detailed information about a property, including images, description, price, location, reviews, and its map location.
 
-![Individual Listing](./screenshots/single-listing.png)
+![Individual Listing](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/show.png)
 
 ---
 
@@ -33,9 +34,13 @@ View detailed information about a property, including images, description, price
 
 Users can register and log in securely to access personalized features and manage their listings.
 
-| Login | Signup |
-|:---:|:---:|
-| ![Login](./screenshots/login.png) | ![Signup](./screenshots/signup.png) |
+#### Login
+
+![Login](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/login.png)
+
+#### Signup
+
+![Signup](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/signup.png)
 
 ---
 
@@ -43,7 +48,7 @@ Users can register and log in securely to access personalized features and manag
 
 Authenticated users can create new property listings and update their existing listings, including property details, pricing, location, and images.
 
-![Edit Listing](./screenshots/edit-listing.png)
+![Edit Listing](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/edit.png)
 
 ---
 
@@ -51,7 +56,7 @@ Authenticated users can create new property listings and update their existing l
 
 Users can share their experiences by submitting reviews and ratings for properties, helping other users make informed decisions.
 
-![Reviews and Ratings](./screenshots/reviews.png)
+![Reviews and Ratings](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/review.png)
 
 ---
 
@@ -59,7 +64,8 @@ Users can share their experiences by submitting reviews and ratings for properti
 
 Listings are geocoded and displayed on interactive maps, allowing users to visualize property locations.
 
-![Map Location](./screenshots/map.png)
+![Map Location](https://raw.githubusercontent.com/usharanidoddmani1010/WanderLust-Fullstack-majorPro/main/map.png)
+
 
 ---
 
